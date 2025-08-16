@@ -1,0 +1,33 @@
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card{
+    display: flex;
+    border-radius: 15px;
+}
+
+.card-left{
+    padding: 40px;
+    width: 60%;
+}
+
+.card-left h2{
+    margin-top: 0%;
+    font-size: 28px;
+}
+
+.card-left p{
+    font-size: 14px;
+}
+
+.card-left ul{
+    margin: 20px;
+    padding-left: 20px;
+
+}
+
